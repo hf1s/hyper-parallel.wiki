@@ -105,3 +105,8 @@ alignment.loss_mask.idx
 这是当前精度对齐的 10 条完整 256K 样本，通过公共 `IndexedSupervisedDataset` 读取。token、已移位 label 和 loss mask 分别保存为三组 Indexed `.bin/.idx` 文件；不重新分词或重新采样，保留两边对齐所需的监督信息。
 
 `expected_inputs.npz` 仅用于核对读取结果，实际训练数据来自上述六个 `.bin/.idx` 文件。
+
+服务器：8.92.7.129:22，容器 cann850-dev3。
+启动脚本（容器内）：bash /workspace/jt-native-loss/evidence/run-validation.sh
+
+数据集前缀（容器内）：/workspace/jt-layout-review/data-loss-review/data/alignment
